@@ -1,7 +1,7 @@
 # CSS: How to do Scrolling and Parallax
 
 
-Scrolling used to be really basic—up and down, and occasionally side to side. Now scroll has taken a larger place in navigation, and HTML and CSS lets you connect animations to scrolling, resulting in new interaction opportunities. This course shows how app and web developers and app developers can leverage scrolling and parallax to program new interface styles. Ray Villalobos demonstrates how to customize CSS for scrolling behaviors, create CSS animations, create scroll-based animations, use ScrollMagic, tween, and use the GreenSock Animation Platform (GSAP). He covers pseudo classes, elements, using transform properties, sequencing, parallax with JavaScript, and more.
+Scrolling used to be really basic—up and down, and occasionally side to side. Now scroll has taken a larger place in navigation, and the HTML and CSS lets you connect animations to scrolling, resulting in new interaction opportunities. This course shows how app and web developers and app developers can leverage scrolling and parallax to program new interface styles. Ray Villalobos demonstrates how to customize CSS for scrolling behaviors, create CSS animations, create scroll-based animations, use ScrollMagic, tween, and use the GreenSock Animation Platform (GSAP). He covers pseudo classes, elements, using transform properties, sequencing, parallax with JavaScript, and more.
 
 ## Instructions
 This repo has branches for each of the videos in the course. You can use the branch pop up menu in github to switch to a specific branch and take a look at the course at that stage, or you can add `/tree/BRANCH_NAME` to the URL to go to the branch you want to access.
